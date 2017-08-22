@@ -9,7 +9,7 @@ It's recommended to run the server in production mode. This involves navigating 
     # DEBUG = False
 
 The default is DEBUG mode.
-One this is done, you can follow the instructions on this page: http://uwsgi-docs.readthedocs.io/en/latest/tutorials/Django_and_nginx.html
+Once this is done, you can follow the instructions on this page: http://uwsgi-docs.readthedocs.io/en/latest/tutorials/Django_and_nginx.html
 
 Nginx on [Windows](http://nginx.org/en/download.html) will work in a similar way. If you find a good tutorial I can post here. I did have it running a few months ago, but I've moved to Ubuntu since, so I don't recall what was required. I know it will work, though. 
 
